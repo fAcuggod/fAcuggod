@@ -15,7 +15,7 @@ Focused on **cryptography**, **number theory**, **conjectures**, and **algorithm
 
 | Repository | Status | Scope |
 | :--- | :--- | :--- |
-| [`Gentleman-Programming/gentle-shell-gpui`](https://github.com/Gentleman-Programming/gentle-shell-gpui) | Contributor *(merged)* | `Rust` · GPUI desktop workspace — template limits & test reliability ([#438](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/438), [#483](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/483)) |
+| [`Gentleman-Programming/gentle-shell-gpui`](https://github.com/Gentleman-Programming/gentle-shell-gpui) | Contributor *(merged)* | `Rust` · GPUI desktop workspace — template limits, RPC decoding & test reliability ([merged PRs](https://github.com/Gentleman-Programming/gentle-shell-gpui/pulls?q=is%3Apr+author%3AfAcuggod+is%3Amerged)) |
 | [`Gentleman-Programming/gentle-shell`](https://github.com/Gentleman-Programming/gentle-shell) | In progress *(PR open)* | `TypeScript` · Terminal workspace — optional parameter normalization ([#3601](https://github.com/Gentleman-Programming/gentle-shell/pull/3601)) |
 
 ### Projects
