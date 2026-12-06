@@ -22,6 +22,7 @@ Focused on **cryptography**, **number theory**, **conjectures**, and **algorithm
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
+| [**`collatz-lab`**](https://github.com/fAcuggod/collatz-lab) | `Python` | Exact-arithmetic laboratory for the Collatz (`3n+1`) conjecture — Terras/Syracuse maps, 2-adic bit mechanics, parity vectors, rational cycles, and inverse trees. |
 | [**`latexOnX`**](https://github.com/fAcuggod/latexOnX) | `TypeScript` · `KaTeX` | Real-time LaTeX math rendering on X (`x.com`). |
 | [**`exactaPy`**](https://github.com/fAcuggod/exactaPy) | `Python` | Step-by-step solver for linear algebra and single-variable calculus. |
 
