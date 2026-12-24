@@ -6,8 +6,8 @@
 
 <br/>
 
-Second-year Computer Science student at the **University of Buenos Aires (FCEN–UBA)**, Argentina.  
-Focused on **cryptography**, **number theory**, **conjectures**, and **algorithms**.
+Second-year Computer Science student at the **University of Buenos Aires (FCEN–UBA)** and **independent researcher** based in Argentina.  
+Working across **number theory** (`math.NT`), **cryptography**, **algorithms**, and **AI / language systems** (`cs.AI`, `cs.CL`).
 
 ---
 
@@ -22,14 +22,14 @@ Focused on **cryptography**, **number theory**, **conjectures**, and **algorithm
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| [**`collatz-lab`**](https://github.com/fAcuggod/collatz-lab) | `Python` | Exact-arithmetic laboratory for the Collatz (`3n+1`) conjecture — Terras/Syracuse maps, 2-adic bit mechanics, parity vectors, rational cycles, and inverse trees. |
 | [**`harness2-improvement-research`**](https://github.com/fAcuggod/harness2-improvement-research) | `Python` · `LaTeX` | Empirical and formal ablation study extending Harness² (`arXiv:2610.14224v1`) — zero-token deterministic verification gates, Level-2 memory anti-poisoning phase transitions, formal proofs, and preprint. |
-| [**`exactaPy`**](https://github.com/fAcuggod/exactaPy) | `Python` | Step-by-step solver for linear algebra and single-variable calculus. |
+| [**`collatz-lab`**](https://github.com/fAcuggod/collatz-lab) | `Rust` · `Python` · `Lean` | Exact-arithmetic laboratory for the Collatz (`3n+1`) conjecture — Terras/Syracuse maps, 2-adic bit mechanics, parity vectors, rational cycles, and inverse trees. |
+| [**`latexOnX`**](https://github.com/fAcuggod/latexOnX) | `TypeScript` · `KaTeX` | Real-time LaTeX math rendering on X (`x.com`). |
 
 ### Areas & Languages
 
-- **Areas:** Cryptography, Number Theory, Conjectures, Algorithms
-- **Languages:** TypeScript, Python, Rust, LaTeX
+- **Areas:** Number Theory (`math.NT`), Cryptography, Conjectures, Algorithms, `cs.AI`, `cs.CL`
+- **Languages:** TypeScript, Python, Rust, Lean, LaTeX
 
 ---
 
